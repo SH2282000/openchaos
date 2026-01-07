@@ -1,13 +1,11 @@
-import { Suspense } from "react";
 import { Countdown } from "@/components/Countdown";
 import { PRList } from "@/components/PRList";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { Suspense } from "react";
 
 export default function Home() {
   return (
     <main className="min-h-screen flex flex-col items-center px-4 py-16 relative">
       <div className="absolute top-4 right-4">
-        <ThemeToggle />
       </div>
       <h1 className="text-4xl sm:text-5xl font-bold tracking-tight">
         OPENCHAOS.DEV
